@@ -1,14 +1,3 @@
-<!--
-  Hello!
-  -
-  Simplefolio is a clean and responsive portfolio template for Developers!
-  Created by Jacobo Martinez.
-  -
-  Github Repo: https://github.com/cobiwave/simplefolio/
-  Readme: https://github.com/cobiwave/simplefolio/README.md
-  -
-  For business & inquires, contact me -> jacobojavier98@gmail.com
--->
 <!doctype html>
 <html lang="en">
   <head>
@@ -16,12 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/png" href="/src/assets/favicon.png" />
 
-    <!-- Todo: put here your site title -->
-    <title>[Your name here] | Developer</title>
-    <!-- Todo: add some coding keywords below - e.g: (javascript, yourusername, etc) -->
-    <meta name="keywords" content="[username], [name], skill" />
-    <!-- Todo: improve your SEO by adding a small description of you -->
-    <meta name="description" content="[Your name here] | Developer" />
+    <title>Feng Gao | Southeast University</title>
+    <meta
+      name="description"
+      content="Feng Maple Gao (高枫) — Master's student in the School of Statistics and Data Science at Southeast University, researching optimization."
+    />
 
     <!-- Marks that JS is available, so reveal animations can hide content before they run -->
     <script>
@@ -36,12 +24,8 @@
     />
     <link rel="stylesheet" href="/src/styles.css" />
     <script type="module" src="/src/main.js"></script>
-
-    <!-- Todo: remove the below script once you finish your portfolio -->
-    <script async defer src="https://buttons.github.io/buttons.js"></script>
   </head>
 
-  <!-- Todo: read the following HTML Todos to create your stunning portfolio website -->
   <body class="bg-paper font-sans text-ink antialiased md:text-lg" id="top">
     <!-- **** Hero Section **** -->
     <section
@@ -52,21 +36,46 @@
         class="mx-auto w-full max-w-7xl text-center md:text-left"
         data-reveal-group
       >
-        <!-- Todo: put your name and title here -->
-        <h1
-          class="mb-10 text-display font-bold tracking-[-0.02em]"
-          data-reveal="hero-title"
+        <div data-reveal="hero-title">
+          <h1 class="mb-4 text-display font-bold tracking-[-0.02em]">
+            I'm Feng Gao
+          </h1>
+          <p class="mb-10 text-xl text-muted md:text-2xl">
+            School of Statistics and Data Science, Southeast University
+          </p>
+        </div>
+
+        <div
+          class="flex flex-wrap items-center justify-center gap-6 md:justify-start"
+          data-reveal="hero-cta"
         >
-          I'm ( Your name here )
-        </h1>
-        <p data-reveal="hero-cta">
           <a class="btn btn-brand text-lg" href="#about">About me</a>
-        </p>
+          <a
+            class="link-underline text-sm font-medium tracking-wider text-muted uppercase"
+            href="#publications"
+            >Publications</a
+          >
+          <a
+            class="link-underline text-sm font-medium tracking-wider text-muted uppercase"
+            href="#internships"
+            >Internships</a
+          >
+          <a
+            class="link-underline text-sm font-medium tracking-wider text-muted uppercase"
+            href="#education"
+            >Education</a
+          >
+          <a
+            class="link-underline text-sm font-medium tracking-wider text-muted uppercase"
+            href="#contact"
+            >Contact</a
+          >
+        </div>
       </div>
     </section>
     <!-- /END Hero Section -->
 
-    <!-- **** About Section **** -->
+    <!-- **** (01) About Section **** -->
     <section id="about" class="px-6 py-24 md:px-10 lg:px-16 lg:py-40">
       <div class="mx-auto max-w-7xl">
         <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
@@ -76,9 +85,8 @@
           >
             <span class="text-muted">(01)</span> About me
           </h2>
-          <!-- Todo: one sentence that sums you up -->
           <p class="text-heading lg:col-span-9" data-reveal="section-intro">
-            [One sentence about who you are and what you care about.]
+            Master's student at Southeast University focusing on optimization.
           </p>
         </div>
 
@@ -86,7 +94,7 @@
           class="mt-16 grid gap-10 md:grid-cols-12 md:gap-8 lg:mt-24"
           data-reveal-group
         >
-          <!-- Todo: your photo, 4:5 portrait (e.g. 1200 × 1500 px) -->
+          <!-- Photo placeholder (4:5 portrait). Upload /src/assets/avatar.jpg later and update src below. -->
           <div
             class="overflow-hidden bg-placeholder md:col-span-5 lg:col-span-4 lg:col-start-4"
             data-reveal="about-image"
@@ -94,59 +102,75 @@
             <img
               class="aspect-4/5 w-full object-cover"
               src="/src/assets/avatar-placeholder.svg"
-              alt="Profile picture"
+              alt="Feng Gao portrait placeholder"
               width="1200"
               height="1500"
               loading="lazy"
             />
           </div>
+
           <div
             class="flex flex-col items-start gap-6 md:col-span-7 md:self-end lg:col-span-4 lg:col-start-9"
             data-reveal="about-text"
           >
             <p class="text-muted">
-              This is where you can describe about yourself. The more you
-              describe about yourself, the more chances you have!
+              Hi! My name is <strong class="font-medium text-ink">Feng Maple Gao</strong> (高枫). I am currently a master's student in the School of Statistics and Data Science at Southeast University, advised by Prof.
+              <a
+                class="link-underline font-medium text-ink"
+                href="https://qhengncsu.github.io/"
+                target="_blank"
+                rel="noreferrer"
+                >Qiang Heng</a
+              >.
             </p>
             <p class="text-muted">
-              Extra Information about you! like hobbies and your goals.
+              My current research focuses on optimization problems in statistics and data science.
             </p>
+            <!-- Uncomment once you upload public/assets/resume.pdf:
             <a
               class="btn btn-brand mt-2"
               href="/assets/resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
-              View Resume
+              View CV
             </a>
+            -->
           </div>
         </div>
       </div>
     </section>
     <!-- /END About Section -->
 
-    <!-- **** Projects Section **** -->
-    <section id="projects" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+    <!-- **** (02) Publications Section **** -->
+    <section id="publications" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
       <div class="mx-auto max-w-7xl border-t border-line pt-24 lg:pt-40">
         <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
           <h2
             class="text-caption uppercase lg:col-span-3"
             data-reveal="section-label"
           >
-            <span class="text-muted">(02)</span> Projects
+            <span class="text-muted">(02)</span> Publications
           </h2>
           <p class="text-heading lg:col-span-9" data-reveal="section-intro">
-            A selection of recent work, from idea to deploy.
+            Selected papers and working manuscripts.
           </p>
         </div>
 
+        <div class="mt-16 lg:mt-24" data-reveal-group>
+          <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal="project-text">
+            <p class="text-muted lg:col-span-9 lg:col-start-4">
+              Research manuscripts are currently in progress — updates coming soon.
+            </p>
+          </div>
+        </div>
+
+        <!-- Future Paper Template: uncomment and fill in when your first paper is ready
         <div class="mt-16 space-y-24 lg:mt-24 lg:space-y-40">
-          <!-- Notice: each <article> is a project -->
           <article
             class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
             data-reveal-group
           >
-            <!-- Todo: project screenshot, 16:10 (e.g. 1600 × 1000 px or larger) -->
             <a
               class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
               href="#!"
@@ -159,7 +183,7 @@
                 src="/src/assets/project-placeholder.svg"
                 width="1600"
                 height="1000"
-                alt="Project Title 0 screenshot"
+                alt="Paper figure"
                 loading="lazy"
               />
             </a>
@@ -167,167 +191,137 @@
               class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
               data-reveal="project-text"
             >
-              <p class="text-caption text-muted uppercase">2026</p>
+              <p class="text-caption text-muted uppercase">2026 · Working Paper</p>
               <h3 class="text-3xl/tight font-medium tracking-tight">
-                Project Title 0
+                Paper Title Here
               </h3>
               <p class="text-muted">
-                Describe the project being very specific, you can use the
-                Twitter standard: no more than 280 characters: complement the
-                information: the skills learned or reinforced in its realization
-                and how you faced it, prove to be proactive in the search for
-                solutions.
+                Feng Gao, Qiang Heng. Brief summary of the paper.
               </p>
-              <!-- Todo: the tools you used -->
               <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
-                <li>HTML</li>
-                <li>Tailwind CSS</li>
-                <li>JavaScript</li>
+                <li>Optimization</li>
+                <li>Julia</li>
               </ul>
               <div class="mt-4 flex flex-wrap items-center gap-6">
-                <a
-                  class="btn btn-brand"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >See Live</a
-                >
-                <a
-                  class="link-underline font-medium"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Source Code</a
-                >
+                <a class="btn btn-brand" href="#!" target="_blank" rel="noreferrer">Paper</a>
+                <a class="link-underline font-medium" href="#!" target="_blank" rel="noreferrer">Code</a>
               </div>
             </div>
           </article>
-          <!-- /END Project -->
+        </div>
+        -->
+      </div>
+    </section>
+    <!-- /END Publications Section -->
 
-          <!-- Notice: each <article> is a project -->
-          <article
-            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
-            data-reveal-group
+    <!-- **** (03) Internships Section **** -->
+    <section id="internships" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+      <div class="mx-auto max-w-7xl border-t border-line pt-24 lg:pt-40">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
           >
-            <a
-              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
-              href="#!"
-              target="_blank"
-              rel="noreferrer"
-              data-reveal="project-image"
-            >
-              <img
-                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
-                src="/src/assets/project-placeholder.svg"
-                width="1600"
-                height="1000"
-                alt="Project Title 1 screenshot"
-                loading="lazy"
-              />
-            </a>
-            <div
-              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
-              data-reveal="project-text"
-            >
-              <p class="text-caption text-muted uppercase">2026</p>
-              <h3 class="text-3xl/tight font-medium tracking-tight">
-                Project Title 1
-              </h3>
-              <p class="text-muted">
-                Demonstrate in this description the skills of a programmer: such
-                as having commitment, having perseverance and accepting
-                alternative solutions. Remember that being a portfolio you are
-                not selling the project, you are selling yourself, it reflects
-                the resources used: Frameworks, libraries, platforms, etc.
-              </p>
-              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
-                <li>React</li>
-                <li>Node.js</li>
-              </ul>
-              <div class="mt-4 flex flex-wrap items-center gap-6">
-                <a
-                  class="btn btn-brand"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >See Live</a
-                >
-                <a
-                  class="link-underline font-medium"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Source Code</a
-                >
-              </div>
-            </div>
-          </article>
-          <!-- /END Project -->
+            <span class="text-muted">(03)</span> Internships
+          </h2>
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            Industry and research experience.
+          </p>
+        </div>
 
-          <!-- Notice: each <article> is a project -->
-          <article
-            class="group/project grid gap-8 lg:grid-cols-12 lg:items-end"
+        <div class="mt-16 lg:mt-24" data-reveal-group>
+          <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal="project-text">
+            <p class="text-muted lg:col-span-9 lg:col-start-4">
+              To be updated.
+            </p>
+          </div>
+        </div>
+
+        <!-- Future Internship Template: uncomment when ready
+        <div class="mt-16 space-y-10 lg:mt-24">
+          <div
+            class="grid gap-4 border-t border-line pt-8 lg:grid-cols-12 lg:gap-8"
             data-reveal-group
           >
-            <a
-              class="group block overflow-hidden bg-placeholder lg:col-span-7 lg:group-even/project:col-start-6"
-              href="#!"
-              target="_blank"
-              rel="noreferrer"
-              data-reveal="project-image"
-            >
-              <img
-                class="aspect-16/10 w-full object-cover transition-transform duration-1000 ease-out-expo group-hover:scale-[1.03]"
-                src="/src/assets/project-placeholder.svg"
-                width="1600"
-                height="1000"
-                alt="Project Title 2 screenshot"
-                loading="lazy"
-              />
-            </a>
-            <div
-              class="flex flex-col items-start gap-4 lg:col-span-4 lg:col-start-9 lg:group-even/project:col-start-1 lg:group-even/project:row-start-1"
+            <p class="text-caption text-muted uppercase lg:col-span-3" data-reveal="project-text">
+              2027 · Summer
+            </p>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <h3 class="text-2xl/tight font-medium tracking-tight">
+                Role Title · Company / Lab Name
+              </h3>
+              <p class="mt-2 text-muted">
+                Brief summary of what you worked on.
+              </p>
+            </div>
+          </div>
+        </div>
+        -->
+      </div>
+    </section>
+    <!-- /END Internships Section -->
+
+    <!-- **** (04) Education Section **** -->
+    <section id="education" class="px-6 pb-24 md:px-10 lg:px-16 lg:pb-40">
+      <div class="mx-auto max-w-7xl border-t border-line pt-24 lg:pt-40">
+        <div class="grid gap-6 lg:grid-cols-12 lg:gap-8" data-reveal-group>
+          <h2
+            class="text-caption uppercase lg:col-span-3"
+            data-reveal="section-label"
+          >
+            <span class="text-muted">(04)</span> Education
+          </h2>
+          <p class="text-heading lg:col-span-9" data-reveal="section-intro">
+            Academic background.
+          </p>
+        </div>
+
+        <div class="mt-16 space-y-10 lg:mt-24">
+          <div
+            class="grid gap-4 border-t border-line pt-8 lg:grid-cols-12 lg:gap-8"
+            data-reveal-group
+          >
+            <p
+              class="text-caption text-muted uppercase lg:col-span-3"
               data-reveal="project-text"
             >
-              <p class="text-caption text-muted uppercase">2026</p>
-              <h3 class="text-3xl/tight font-medium tracking-tight">
-                Project Title 2
+              2026 – Present
+            </p>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <h3 class="text-2xl/tight font-medium tracking-tight">
+                Southeast University
               </h3>
-              <p class="text-muted">
-                If the project was collaborative, reflect it in this
-                description, that will demonstrate communication and/or
-                leadership skills. Additionally, if you made use of the mastery
-                of a second language, it will reflect on you professionalism.
+              <p class="mt-2 text-muted">
+                M.S. Student, Department of Applied Statistics, School of Statistics and Data Science
               </p>
-              <ul class="flex flex-wrap gap-x-4 gap-y-1 text-caption uppercase">
-                <li>Vue</li>
-                <li>Firebase</li>
-              </ul>
-              <div class="mt-4 flex flex-wrap items-center gap-6">
-                <a
-                  class="btn btn-brand"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >See Live</a
-                >
-                <a
-                  class="link-underline font-medium"
-                  href="#!"
-                  target="_blank"
-                  rel="noreferrer"
-                  >Source Code</a
-                >
-              </div>
             </div>
-          </article>
-          <!-- /END Project -->
+          </div>
+
+          <div
+            class="grid gap-4 border-t border-line pt-8 lg:grid-cols-12 lg:gap-8"
+            data-reveal-group
+          >
+            <p
+              class="text-caption text-muted uppercase lg:col-span-3"
+              data-reveal="project-text"
+            >
+              2022 – 2026
+            </p>
+            <div class="lg:col-span-9" data-reveal="project-text">
+              <h3 class="text-2xl/tight font-medium tracking-tight">
+                Nanjing Agricultural University
+              </h3>
+              <p class="mt-2 text-muted">
+                Bachelor's Degree, Department of Sociology
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
-    <!-- /END Projects Section -->
+    <!-- /END Education Section -->
 
-    <!-- **** Contact Section **** -->
+    <!-- **** (05) Contact Section **** -->
     <section
       id="contact"
       class="on-dark bg-ink px-6 py-24 text-paper md:px-10 lg:px-16 lg:py-40"
@@ -340,14 +334,14 @@
           class="text-caption uppercase lg:col-span-3"
           data-reveal="section-label"
         >
-          <span class="text-paper/60">(03)</span> Contact
+          <span class="text-paper/60">(05)</span> Contact
         </h2>
         <p class="text-heading lg:col-span-9" data-reveal="section-intro">
-          [Put your call to action here]
+          Feel free to reach out for research collaborations or academic discussions.
         </p>
         <p class="mt-6 lg:col-span-9 lg:col-start-4" data-reveal="contact-cta">
-          <a class="btn btn-light text-lg" href="mailto:example@email.com"
-            >Call to Action</a
+          <a class="btn btn-light text-lg" href="mailto:gaofeng3816@gmail.com"
+            >gaofeng3816@gmail.com</a
           >
         </p>
       </div>
@@ -355,42 +349,30 @@
     <!-- /END Contact Section -->
 
     <!-- **** Footer Section **** -->
-    <!-- Icons: Font Awesome Free by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0) -->
     <footer class="on-dark bg-ink px-6 pb-10 text-paper md:px-10 lg:px-16">
       <div
         class="mx-auto flex max-w-7xl flex-col gap-8 border-t border-paper/15 pt-8 md:flex-row md:items-center md:justify-between"
       >
-        <!-- Notice: if you want to give me some credit, it will be huge for me! if not, put your data on it -->
         <p class="text-sm text-paper/60">
-          © 2026 - Template developed by
-          <a
-            class="link-underline text-paper"
-            href="https://github.com/cobiwave"
-            target="_blank"
-            rel="noreferrer"
-            >Jacobo Martínez</a
-          >
+          © 2026 Feng Maple Gao (高枫)
         </p>
 
         <div class="flex items-center gap-2">
-          <!-- Todo: put your social profile links in each href -->
           <ul class="flex gap-1">
             <li>
               <a
                 class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
-                href="#!"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="X (Twitter)"
+                href="mailto:gaofeng3816@gmail.com"
+                aria-label="Email"
               >
                 <svg
                   class="size-5"
-                  viewBox="0 0 448 512"
+                  viewBox="0 0 512 512"
                   fill="currentColor"
                   aria-hidden="true"
                 >
                   <path
-                    d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"
+                    d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"
                   />
                 </svg>
               </a>
@@ -398,27 +380,7 @@
             <li>
               <a
                 class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
-                href="#!"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="LinkedIn"
-              >
-                <svg
-                  class="size-5"
-                  viewBox="0 0 448 512"
-                  fill="currentColor"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"
-                  />
-                </svg>
-              </a>
-            </li>
-            <li>
-              <a
-                class="flex size-11 items-center justify-center text-paper/60 transition-colors hover:text-paper"
-                href="#!"
+                href="https://github.com/Fengggao"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="GitHub"
@@ -455,28 +417,6 @@
           </a>
         </div>
       </div>
-
-      <!-- TO DO: remove this entire paragraph once you finish your portfolio -->
-      <p class="mx-auto mt-8 max-w-7xl">
-        <a
-          class="github-button"
-          href="https://github.com/cobiwave/simplefolio/fork"
-          data-icon="octicon-repo-forked"
-          data-size="large"
-          data-show-count="true"
-          aria-label="Fork cobiwave/simplefolio on GitHub"
-          >Fork</a
-        >
-        <a
-          class="github-button"
-          href="https://github.com/cobiwave/simplefolio"
-          data-icon="octicon-star"
-          data-size="large"
-          data-show-count="true"
-          aria-label="Star cobiwave/simplefolio on GitHub"
-          >Star</a
-        >
-      </p>
     </footer>
     <!-- /END Footer Section -->
   </body>
